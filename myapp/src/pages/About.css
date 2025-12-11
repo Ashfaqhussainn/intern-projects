@@ -1,0 +1,25 @@
+.about-info {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #4e54c8, #8f94fb);
+  color: white;
+  border-radius: 16px;
+  margin: 20px;
+
+}
+
+.about-info h1 {
+  font-size: 42px;
+  letter-spacing: 1px;
+  font-weight: bold;
+  color: black;
+}
+
+.about-section {
+  margin: 30px;
+  padding: 40px;
+  background: #f8f9fa;
+  border-radius: 16px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  min-height: 300px;
+}
